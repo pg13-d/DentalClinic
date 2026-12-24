@@ -83,7 +83,7 @@ mvn test
    ```
 2. Запустить приложение:
    ```bash
-   .\mvnw.cmd spring-boot:run
+   mvn spring-boot:run
    ```
 3. Открыть в браузере: `http://localhost:8080`
 4. Консоль базы данных H2 доступна по адресу: `http://localhost:8080/h2-console` (JDBC URL: `jdbc:h2:mem:dental`, User: `sa`, пароль пустой).

@@ -78,7 +78,7 @@ mvn test
 ## 7. Инструкция по запуску
 1. Клонировать репозиторий и перейти в директорию проекта:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/pg13-d/DentalClinic
    cd DentalClinic
    ```
 2. Запустить приложение:
